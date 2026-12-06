@@ -117,7 +117,3 @@ This project is designed to demonstrate practical applications of LangGraph and 
 ## ⚠️ Disclaimer
 
 This project is intended for educational and demonstration purposes. It initially uses mock order data and simulated business operations. Real payment and refund integrations require appropriate authentication, authorization, validation, and security controls.
-
-## 📄 License
-
-MIT License
